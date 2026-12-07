@@ -1,0 +1,129 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+    <head> 
+
+        <meta charset="UTF-8"> 
+
+        <meta name="viewport" content="width=device-with, initial-scale=1.0"> 
+
+        <link rel="stylesheet" href="css/styles.css">
+
+        <title>North Star Bakery</title> 
+
+    </head> 
+
+    <body> 
+
+        <a href="#main-content">Skip to main content</a> 
+
+        <header> 
+
+            <h1>Contact</h1> 
+
+            <nav aria-label="Primary"> 
+
+                <ul> 
+
+                    <li><a href="products.html">Products</a></li> 
+
+                    <li><a href="contact.html" aria-current="page">Contact</a></li> 
+
+                    <li><a href="about.html">About</a></li> 
+
+                    <li><a href="index.html">Home</a></li> 
+
+                </ul> 
+
+            </nav> 
+
+        </header> 
+
+        <main id="#main-content"> 
+
+            <form action="/contact" method="post"> 
+
+                <fieldset> 
+
+                    <legend>Your Contact Information</legend> 
+
+                    <label> 
+
+                        Full Name 
+
+                        <input type="text" name="full_name" min_length="1" max_length="50" required> 
+
+                    </label> 
+
+                    <label> 
+
+                        Email 
+
+                        <input type="email" name="email" required> 
+
+                    </label> 
+
+                    <label> 
+
+                        Phone number  
+
+                        <input type="tel" name="customer_phone_num" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required> 
+
+                    </label> 
+
+                </fieldset> 
+
+                <fieldset> 
+
+                    <legend>Comments and Inquires About Products</legend> 
+
+                    <label> 
+
+                        Comments 
+
+                        <input type="textarea" name="comments"> 
+
+                    </label>                      
+
+                </fieldset> 
+
+                <fieldset> 
+
+                    <legend>Response Preference</legend> 
+
+                    <input type="radio" id="contactMethodEmail" name="contactMethod" type="email" checked> 
+
+                    <label for="contactMethodEmail">Email</label> 
+
+                    <br> 
+
+                    <input type="radio" id="contactMethodText" name="contactMethod" type="text"> 
+
+                    <label for="contactMethodText">Text Message</label> 
+
+                    <br> 
+
+                    <input type="radio" id="contactMethodPhone" name="contactMethod" type="phone"> 
+
+                    <label for="contactMethodPhone">Phone</label> 
+
+                </fieldset> 
+
+                <button type="submit">Submit</button> 
+
+            </form> 
+
+ 
+
+        </main> 
+
+        <footer aria-label="Footer"> 
+
+            <p>&copy; 2026 North Star Bakery</p> 
+
+        </footer> 
+
+    </body> 
+
+</html> 
