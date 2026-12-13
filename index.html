@@ -44,27 +44,64 @@
         
         <main id="#main-content"> 
 
-            <h2>Visit Our Store</h2> 
-
                 <figure>  
 
                     <picture> 
 
-                        <source srcset="images/bakery-storefront_c.png" media="(min-width: 800px)"> <!--to cycle through screen sizes--> 
+                        <source srcset="images/bakery-storefront_c.png" media="(min-width: 800px)" > <!--to cycle through screen sizes--> 
 
                         <source srcset="images/bakery-storefront_c.png" media="(min-width: 500px)"> 
 
-                        <img src="images/bakery-storefront_c.png" alt="A glass storefront with bread and other baked goods in the window"> 
+                        <img src="images/bakery-storefront_c.png" alt="A glass storefront with bread and other baked goods in the window" width="100%" height="auto"> 
 
                         <figcaption>A view of North Star Bakery.</figcaption> 
 
                     </picture>   
 
-                </figure>                               
+                </figure>
+                <h2>Hello and welcome to our bakery.</h2>  
+                <br>
+                <p>North Star Bakery is known for its fresh baked breads, artisan cookies, cakes and other baked goods. It is the most 
+                    popular bakery on the East Side of Boise and serves many customers including popular restaraunts. 
+                </p> 
+                
+                <h2 id="featured-item-this-week">
+                    The Featured Item of the Week Is: Honey Oat Brown Bread
+                </h2>
+                <figure>
+                    <picture>
+                        <source srcset="images/bakery-signature-loaf_c.png" media="(min-width: 800px)" width="50%" height="50%" >
+                        <source srcset="images/bakery-signature-loaf_c.png" media="(min-width: 500px)" width="50%" height="50%"> 
+                        <source srcset="images/bakery-signature-loaf_c.png" media="(max-width: 499px)" width="100%" height="100%"> 
+
+                        <img src="images/bakery-signature-loaf_c.png" alt="A fresh baked loaf of honey oat brown bread" width="30%" height="30%">
+                        <figcaption>Item of the week.</figcaption>
+                    </picture>
+                </figure>
 
         </main>            
 
         <footer aria-label="Footer"> 
+            <div class="footer-boxes">
+                <div class="hours-location">
+                    <h3>Hours</h3>
+                    <p class="store-hours">Mon-Fri: 7:00-4:00<br>Sat & Sun: 8:00-5:00</p>
+                    <h3>Location</h3>
+                    <p class="store-location">1124 Ave C<br>Boise, Idaho<br>83712</p>
+                </div>
+                <div class="footer-logo-div">
+                    <figure>
+                        <picture>
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 800px)" width="30%">
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 500px)" width="50%"> 
+                            <source srcset="images/bakery-logo_c.png" media="(max-width: 499px)" width="90%"> 
+
+                            <img src="images/bakery-logo_c.png" alt="A bakery logo with a loaf of bread" width="80%">
+                    
+                        </picture>
+                    </figure>
+                </div>
+            </div>
 
             <p>&copy; 2026 North Star Bakery</p> 
 

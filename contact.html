@@ -42,7 +42,7 @@
 
         <main id="#main-content"> 
 
-            <form action="/contact" method="post"> 
+            <form action="/contact" method="post" class="contact-form"> 
 
                 <fieldset> 
 
@@ -66,49 +66,67 @@
 
                     <label> 
 
-                        Phone number  
+                        Pickup date  
 
-                        <input type="tel" name="customer_phone_num" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required> 
+                        <input type="date" name="pickup-date" required> 
 
                     </label> 
 
-                </fieldset> 
+                    <label for="request-type"> 
+                        Request type: </label> 
 
-                <fieldset> 
+                        <select id="request-type" name="request-type">
+                            <option value="">-- Select Order Type --</option>
+                            <option value="custom-order">Custom Order</option>
+                            <option value="catering-order">Catering Order</option>
+                            <option value="request-info">Request Information</option>
+                        </select>
 
-                    <legend>Comments and Inquires About Products</legend> 
+                    </label> 
 
                     <label> 
 
-                        Comments 
+                        Item details 
 
-                        <input type="textarea" name="comments"> 
+                        <input type="textarea" name="item-details" rows="5" cols="50" required> 
 
-                    </label>                      
+                    </label> 
+
+                    <label> 
+
+                        Allergy notes</label>
+
+                        <label> 
+                            <input type="checkbox" name="allergy-notes" value="peanut">Peanut 
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="wheat">Wheat
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="milk">Milk
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="eggs">Eggs
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="tree-nuts">
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="soy">Soy
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="sesame">Sesame
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="fish">Fish
+                        </label>
+                        <label>
+                            <input type="checkbox" name="allergy-notes" value="crustacean-shellfish">Crustacean shellfish
+                        </label>
+                    </label> 
 
                 </fieldset> 
-
-                <fieldset> 
-
-                    <legend>Response Preference</legend> 
-
-                    <input type="radio" id="contactMethodEmail" name="contactMethod" type="email" checked> 
-
-                    <label for="contactMethodEmail">Email</label> 
-
-                    <br> 
-
-                    <input type="radio" id="contactMethodText" name="contactMethod" type="text"> 
-
-                    <label for="contactMethodText">Text Message</label> 
-
-                    <br> 
-
-                    <input type="radio" id="contactMethodPhone" name="contactMethod" type="phone"> 
-
-                    <label for="contactMethodPhone">Phone</label> 
-
-                </fieldset> 
+ 
 
                 <button type="submit">Submit</button> 
 
@@ -119,6 +137,26 @@
         </main> 
 
         <footer aria-label="Footer"> 
+            <div class="footer-boxes">
+                <div class="hours-location">
+                    <h3>Hours</h3>
+                    <p class="store-hours">Mon-Fri: 7:00-4:00<br>Sat & Sun: 8:00-5:00</p>
+                    <h3>Location</h3>
+                    <p class="store-location">1124 Ave C<br>Boise, Idaho<br>83712</p>
+                </div>
+                <div class="footer-logo-div">
+                    <figure>
+                        <picture>
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 800px)" width="30%">
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 500px)" width="50%"> 
+                            <source srcset="images/bakery-logo_c.png" media="(max-width: 499px)" width="90%"> 
+
+                            <img src="images/bakery-logo_c.png" alt="A bakery logo with a loaf of bread" width="80%">
+                    
+                        </picture>
+                    </figure>
+                </div>
+            </div>
 
             <p>&copy; 2026 North Star Bakery</p> 
 

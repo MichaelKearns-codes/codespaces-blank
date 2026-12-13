@@ -87,9 +87,25 @@ picture {
     display: block;
 }
 
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
 footer {
     padding: 0 var(--space-md);
+    background-color: #D88C5A;
+    color: #2F2A26;
+    width: 100%;
 }
+
+.footer-boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;    
+}
+
 
 /* Tablet: 768 px and up */
 @media (min-width: 768px) {
