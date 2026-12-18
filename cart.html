@@ -1,0 +1,103 @@
+
+
+let cart = [];
+function saveCart() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+}
+
+cart.push({name: "Cookies", price: 2.99});
+saveCart();
+
+
+
+
+const value = localStorage.getItem(key);
+console.log(key);
+
+
+
+
+JSON.parse(dict or array)
+
+
+
+
+const searches = JSON.parse(localStorage.getItem("searches"));
+
+
+
+
+
+const storedData = localStorage.getItem("settings");
+
+let settings;
+if (storedData !== null) {
+settings = JSON.parse(storedData);
+} else {
+settings = { theme: "light", fontSize: 14 };
+}
+
+
+
+function loadProducts() {
+fetch('data/products.json')
+.then(response => {
+if (!response.ok) {
+throw new Error('Failed to load: ' + response.status);
+}
+return response.json();
+})
+.then(products => {
+displayProducts(products);
+})
+.catch(error => {
+showErrorMessage('Unable to load products. Please try again later.');
+console.error(error);
+});
+}
+
+
+
+const product = {
+name: "Wireless Headphones",
+price: 79.99,
+brand: "AudioTech",
+rating: 4.5
+};
+
+function renderProductDetails(item) {
+return `
+<section class="product-details">
+<h1>${item.name}</h1>
+<p class="brand">By ${item.brand}</p>
+<p class="price">$${item.price.toFixed(2)}</p>
+<p class="rating">Rating: ${item.rating} / 5</p>
+</section>
+`;
+}
+
+document.querySelector(".main-content").innerHTML = renderProductDetails(product);
+
+
+
+const nameInput = document.getElementById('name');
+const emailInput = document.getElementById('email');
+
+nameInput.addEventListener('input', function() {
+localStorage.setItem('formName', nameInput.value);
+});
+
+emailInput.addEventListener('input', function() {
+localStorage.setItem('formEmail', emailInput.value);
+});
+
+function loadFormData() {
+const savedName = localStorage.getItem('formName');
+const savedEmail = localStorage.getItem('formEmail');
+
+if (savedName) nameInput.value = savedName;
+if (savedEmail) emailInput.value = savedEmail;
+}
+
+loadFormData();
+

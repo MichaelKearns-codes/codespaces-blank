@@ -3,6 +3,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    
 }
 
 :root {
@@ -59,6 +60,7 @@ nav li {
 
 h1 {
     padding: var(--space-sm);
+    margin-top: var(--space-md);
     font-family: Arial, sans-serif;  
     font-weight: 600;
     font-size: 2rem;
@@ -66,8 +68,9 @@ h1 {
     
 }
 
-h2, h3 {
+h2, .our-story-h, .our-sources-h, .staff-highlights-h{
     padding: var(--space-xs);
+    margin-top: var(--space-md);
     font-family: Arial, sans-serif;
     font-weight: 500;
     font-size: 1.5rem;
@@ -75,10 +78,28 @@ h2, h3 {
     
 }
 
+h3, .staff-highlights-name {
+    padding: var(--space-xs);
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+p, .our-story-p, .our-sources-p, .staff-highlights-p {
+    font-family: sans-serif, Arial;
+    font-size: .75rem;
+    padding: var(--space-xs);
+}
+
 img {    
     max-width: 100%;
     height: auto;
     display: block;
+}
+
+figure {
+    margin: var(--space-xl);
 }
 
 picture {     
@@ -90,10 +111,50 @@ picture {
 .contact-form {
     display: flex;
     flex-direction: column;
+    padding: var(--space-xs);
+    gap: 1rem;
+    max-width:400px;
 }
+
+.error-message {
+    color: red;
+    font-size: 0.875rem;
+}
+
+.input-error {
+    border-color:red;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 16px;
+    display: none;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 1000px;
+    padding: 16px;
+    display: block;
+    background-color: #D88C5A;
+    color: #2F2A26;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 16px;
+    text-align: left;
+    background-color: #D88C5A;
+    color: #2F2A26;
+    border: none;
+    cursor: pointer;
+}
+
 
 footer {
     padding: 0 var(--space-md);
+    margin-top: var(--space-lg);
     background-color: #D88C5A;
     color: #2F2A26;
     width: 100%;
@@ -104,6 +165,13 @@ footer {
     flex-direction: row;
     justify-content: space-between;
     width: 100%;    
+}
+
+.footer-logo-div {
+    display: block;
+    width: 20rem;
+    max-width: 100%;
+    height: auto;
 }
 
 
@@ -135,24 +203,6 @@ footer {
         
     }
 
-    h1 {
-        padding: var(--space-sm);
-        font-family: Arial, sans-serif;  
-        font-weight: 700;
-        font-size: 3rem;
-        font-style: italic;
-        
-        
-    }
-
-    h2, h3 {
-        padding: var(--space-xs);
-        font-family: Arial, sans-serif;
-        font-weight: 600;
-        font-size: 2rem;
-        font-style: italic;
-        
-    }
 }
 
 
@@ -183,23 +233,6 @@ footer {
         justify-content: space-between;
     }
 
-    h1 {
-        padding: var(--space-sm);
-        font-family: Arial, sans-serif;  
-        font-weight: 700;
-        font-size: 3rem;
-        font-style: italic;
-        
-    }
-
-    h2, h3 {
-        padding: var(--space-xs);
-        font-family: Arial, sans-serif;
-        font-weight: 600;
-        font-size: 2rem;
-        font-style: italic;
-        
-    }
 }
 
 

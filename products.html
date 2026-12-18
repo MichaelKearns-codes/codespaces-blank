@@ -35,7 +35,11 @@
 
                     <li><a href="index.html">Home</a></li> 
 
+                    <li><a href="accordion.html">Cart</a></li>
+
                 </ul> 
+
+                
 
             </nav> 
 
@@ -63,7 +67,6 @@
                 Your browser does not support the video element. 
 
             </video> 
-
              
             <h2>Featured Products</h2>
             <figure>
@@ -73,7 +76,7 @@
                     <source srcset="images/bakery-signature-loaf_c.png" media="(max-width: 499px)" width="100%" height="100%"> 
 
                     <img src="images/bakery-signature-loaf_c.png" alt="A fresh baked loaf of honey oat brown bread" width="30%" height="30%">
-                    <h3>Honey oat brown bread. $5-12</h3>
+                    <h3>Honey oat brown bread. $7 <button id="addHOBB">Add</button></h3>
                 </picture>
             </figure>
 
@@ -83,7 +86,7 @@
                     <source srcset="images/bakery-feature-small_c.png" media="(min-width: 500px)" width="50%" height="50%"> 
                     <source srcset="images/bakery-feature-small_c.png" media="(max-width: 499px)" width="100%" height="100%"> 
                     <img src="images/bakery-feature-small_c.png" alt="Store racks full of cookies" width="30%" height="30%">
-                    <h3>Gourmet Cookies. $2-4 per cookie.</h3>
+                    <h3>Gourmet Cookies. $2 per cookie.<button id="addCookies">Add</button></h3>
                 </picture>
             </figure>
 
@@ -93,7 +96,7 @@
                     <source srcset="images/bakery-bread_c.png" media="(min-width: 500px)" width="50%" height="50%"> 
                     <source srcset="images/bakery-bread_c.png" media="(max-width: 499px)" width="100%" height="100%"> 
                     <img src="images/bakery-bread_c.png" alt="A variety of fresh bread loaves in a window display" width="30%" height="30%">
-                    <h3>Fresh bread. $6-12 per loaf.</h3>
+                    <h3>Fresh bread. $7 per loaf.<button id="addFBread">Add</button></h3>
                 </picture>
             </figure>
              
@@ -111,23 +114,24 @@
                 <div class="footer-logo-div">
                     <figure>
                         <picture>
-                            <source srcset="images/bakery-logo_c.png" media="(min-width: 800px)" width="30%">
-                            <source srcset="images/bakery-logo_c.png" media="(min-width: 500px)" width="50%"> 
-                            <source srcset="images/bakery-logo_c.png" media="(max-width: 499px)" width="90%"> 
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 800px)">
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 500px)"> 
+                            <source srcset="images/bakery-logo_c.png" media="(max-width: 499px)"> 
 
-                            <img src="images/bakery-logo_c.png" alt="A bakery logo with a loaf of bread" width="80%">
+                            <img src="images/bakery-logo_c.png" alt="A bakery logo with a loaf of bread">
                     
                         </picture>
                     </figure>
                 </div>
             </div>
 
+
             <p>&copy; 2026 North Star Bakery</p> 
 
         </footer> 
 
      
-
+    <script src="js/cart.js"></script>
     </body> 
 
      

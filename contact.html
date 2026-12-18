@@ -34,6 +34,8 @@
 
                     <li><a href="index.html">Home</a></li> 
 
+                    <li><a href="accordion.html">Cart</a></li>
+
                 </ul> 
 
             </nav> 
@@ -43,89 +45,89 @@
         <main id="#main-content"> 
 
             <form action="/contact" method="post" class="contact-form"> 
+              
+                <legend><h2>Your Contact Information:</h2></legend> 
 
-                <fieldset> 
+                <label> 
 
-                    <legend>Your Contact Information</legend> 
+                        Full Name: 
 
-                    <label> 
+                    <input type="text" name="username" min_length="1" max_length="50" required> 
+                    <span class="error-message" id="usernameErrorMessage"></span>
 
-                        Full Name 
+                </label> 
 
-                        <input type="text" name="full_name" min_length="1" max_length="50" required> 
+                <label> 
 
-                    </label> 
+                        Email: 
 
-                    <label> 
+                    <input type="email" name="email" required>
+                    <span class="error-message" id="emailErrorMessage"></span> 
 
-                        Email 
+                </label> 
 
-                        <input type="email" name="email" required> 
+                <label> 
 
-                    </label> 
+                        Pickup date:  
 
-                    <label> 
+                    <input type="date" name="pickup-date"> 
 
-                        Pickup date  
+                </label> 
 
-                        <input type="date" name="pickup-date" required> 
-
-                    </label> 
-
-                    <label for="request-type"> 
+                <label for="request-type"> 
                         Request type: </label> 
 
-                        <select id="request-type" name="request-type">
-                            <option value="">-- Select Order Type --</option>
-                            <option value="custom-order">Custom Order</option>
-                            <option value="catering-order">Catering Order</option>
-                            <option value="request-info">Request Information</option>
-                        </select>
+                    <select id="request-type" name="request-type">
+                        <option value="">-- Select Order Type --</option>
+                        <option value="custom-order">Custom Order</option>
+                        <option value="catering-order">Catering Order</option>
+                        <option value="request-info">Request Information</option>
+                    </select>
 
-                    </label> 
+                </label> 
+
+                <label> 
+
+                        Item details: 
+
+                    <textarea name="item-details" rows="5" cols="50"></textarea> 
+
+                </label> 
+
+                <label> 
+
+                        Allergy notes: </label>
 
                     <label> 
+                        <input type="checkbox" name="allergy-notes" value="peanut">Peanut 
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="wheat">Wheat
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="milk">Milk
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="eggs">Eggs
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="tree-nuts">Tree nuts
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="soy">Soy
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="sesame">Sesame
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="fish">Fish
+                    </label>
+                    <label>
+                        <input type="checkbox" name="allergy-notes" value="crustacean-shellfish">Crustacean shellfish
+                    </label>
+                    
 
-                        Item details 
-
-                        <input type="textarea" name="item-details" rows="5" cols="50" required> 
-
-                    </label> 
-
-                    <label> 
-
-                        Allergy notes</label>
-
-                        <label> 
-                            <input type="checkbox" name="allergy-notes" value="peanut">Peanut 
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="wheat">Wheat
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="milk">Milk
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="eggs">Eggs
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="tree-nuts">
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="soy">Soy
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="sesame">Sesame
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="fish">Fish
-                        </label>
-                        <label>
-                            <input type="checkbox" name="allergy-notes" value="crustacean-shellfish">Crustacean shellfish
-                        </label>
-                    </label> 
-
-                </fieldset> 
+                
  
 
                 <button type="submit">Submit</button> 
@@ -147,11 +149,11 @@
                 <div class="footer-logo-div">
                     <figure>
                         <picture>
-                            <source srcset="images/bakery-logo_c.png" media="(min-width: 800px)" width="30%">
-                            <source srcset="images/bakery-logo_c.png" media="(min-width: 500px)" width="50%"> 
-                            <source srcset="images/bakery-logo_c.png" media="(max-width: 499px)" width="90%"> 
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 800px)">
+                            <source srcset="images/bakery-logo_c.png" media="(min-width: 500px)"> 
+                            <source srcset="images/bakery-logo_c.png" media="(max-width: 499px)"> 
 
-                            <img src="images/bakery-logo_c.png" alt="A bakery logo with a loaf of bread" width="80%">
+                            <img src="images/bakery-logo_c.png" alt="A bakery logo with a loaf of bread">
                     
                         </picture>
                     </figure>
@@ -161,7 +163,7 @@
             <p>&copy; 2026 North Star Bakery</p> 
 
         </footer> 
-
+        <script src="js/form_validation.js"></script>
     </body> 
 
 </html> 
