@@ -3,6 +3,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif;
     
 }
 
@@ -32,6 +33,9 @@ header {
     
 }
 
+a {
+    color: #6B3E26;
+}
 nav {
     background-color: #D88C5A;
     color: #2F2A26;
@@ -48,6 +52,7 @@ nav ul {
     box-sizing: border-box;  
     list-style: none;
     flex-wrap: wrap;
+    
      
 }
 
@@ -55,15 +60,21 @@ nav li {
     padding: var(--space-md);    
     text-align: center;
     justify-content: space-between;
-    font-size: 1.25rem;    
+    font-size: 1.25rem;
+    
+}
+
+nav li a {
+    color:#2F2A26;
 }
 
 h1 {
     padding: var(--space-sm);
+    margin-right: var(--space-md);
     margin-top: var(--space-md);
     font-family: Arial, sans-serif;  
     font-weight: 600;
-    font-size: 2rem;
+    font-size: 3rem;
     font-style: italic;
     
 }
@@ -86,9 +97,10 @@ h3, .staff-highlights-name {
     font-style: italic;
 }
 
+
 p, .our-story-p, .our-sources-p, .staff-highlights-p {
     font-family: sans-serif, Arial;
-    font-size: .75rem;
+    font-size:  1rem;
     padding: var(--space-xs);
 }
 
@@ -151,6 +163,28 @@ picture {
     cursor: pointer;
 }
 
+header {
+    padding: 0 var(--space-s);
+    margin-top: var(--space-s);
+    width: 100%;
+}
+
+.header-boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;    
+}
+
+.header-logo-div {
+    display: block;
+    width: 15rem;
+    max-width: 100%;
+    height: auto;
+    
+    
+}
+
 
 footer {
     padding: 0 var(--space-md);
@@ -203,6 +237,12 @@ footer {
         
     }
 
+    h1 {
+        font-size: 5rem;
+        margin-right: var(--space-lg);
+        margin-top: var(--space-lg);
+    }
+
 }
 
 
@@ -231,6 +271,12 @@ footer {
         font-size: 1.25rem;
         align-items: center;        
         justify-content: space-between;
+    }
+
+    h1 {
+        font-size: 4rem;
+        margin-right: var(--space-xl);
+        margin-top: var(--space-xl);
     }
 
 }
